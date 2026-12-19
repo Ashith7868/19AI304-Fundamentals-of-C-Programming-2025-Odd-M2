@@ -91,7 +91,8 @@ int main() {
 
 ```
 # Output:
-![alt text](image.png)
+<img width="1217" height="758" alt="image" src="https://github.com/user-attachments/assets/04045f87-c802-4926-b915-9f9ef0aea568" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -138,7 +139,7 @@ int main() {
 }
 ```
 # Output:
-![alt text](image-1.png)
+<img width="1213" height="492" alt="image" src="https://github.com/user-attachments/assets/5ecc4cd0-d9c2-41c5-9b33-12bdee75d002" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -211,8 +212,8 @@ int main() {
 }
 ```
 # Output:
-![alt text](image-2.png)
-![alt text](image-3.png)
+<img width="384" height="257" alt="image" src="https://github.com/user-attachments/assets/6df89d52-f1d7-4d13-8ec6-8e3b4f3b945c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -295,7 +296,8 @@ int main() {
 }
 ```
 # Output:
-![alt text](image-4.png)
+<img width="1131" height="782" alt="image" src="https://github.com/user-attachments/assets/8c15a8b8-d5d8-4e76-9b3a-d5531609d7bf" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -377,7 +379,8 @@ int main() {
 }
 ```
 # Output:
-![alt text](image-5.png)
+<img width="1196" height="771" alt="image" src="https://github.com/user-attachments/assets/64d68142-ed59-492e-a8ef-705ddcd1b22e" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
